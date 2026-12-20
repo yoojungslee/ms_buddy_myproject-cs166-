@@ -1,0 +1,4 @@
+identifier,formula,adduct,reason
+MassSpecGymID0179402,C22H28N7O+,[M+H]+,Invalid formula syntax at position 9: 'C22H28N7O+'.
+MassSpecGymID0400853,C10H30O5Si5,[M+H]+,"Unsupported element 'Si'. Supported elements: C, H, Br, Cl, F, I, K, N, Na, O, P, S."
+MassSpecGymID0400854,C10H30O5Si5,[M+H]+,"Unsupported element 'Si'. Supported elements: C, H, Br, Cl, F, I, K, N, Na, O, P, S."

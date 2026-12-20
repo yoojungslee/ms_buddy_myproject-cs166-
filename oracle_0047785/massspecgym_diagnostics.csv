@@ -1,0 +1,4 @@
+mode,identifier,loss_queries,peaks_with_added_losses,added_loss_hits,ms2_filtered_candidates,ms2_filtered_hit,extended_precursors_after_filter,prelimit_candidates,prelimit_hit,extended_precursors_before_filter,retained_candidates,retained_hit
+A,MassSpecGymID0047785,18,0,0,250,False,0,251,False,0,25,False
+B,MassSpecGymID0047785,18,0,0,250,False,0,251,False,0,25,False
+C,MassSpecGymID0047785,18,8,11,252,True,36,253,True,40,25,False

@@ -1,0 +1,10 @@
+identifier,peak_mz,fragment,required_loss,coverage,passes_pair_dbe,passes_pair_mass
+MassSpecGymID0047785,125.10723114013672,C7H13N2,C15H18Cl2N8,outside_full_double,True,False
+MassSpecGymID0047785,142.13458251953125,C7H16N3,C15H15Cl2N7,outside_full_double,True,False
+MassSpecGymID0047785,167.1295166015625,C8H15N4,C14H16Cl2N6,outside_full_double,True,False
+MassSpecGymID0047785,170.04701232910156,C8H4N5,C14H27Cl2N5,outside_full_double,True,True
+MassSpecGymID0047785,184.15586853027344,C8H18N5,C14H13Cl2N5,outside_full_double,True,True
+MassSpecGymID0047785,195.0410919189453,C9H3N6,C13H28Cl2N4,outside_full_double,True,False
+MassSpecGymID0047785,279.12884521484375,C12H23Cl2N3,C10H8N7,outside_full_double,True,True
+MassSpecGymID0047785,319.142822265625,C16H15N8,C6H16Cl2N2,outside_full_double,True,False
+MassSpecGymID0047785,338.1689147949219,C22H25ClN,H6ClN9,outside_full_double,True,True

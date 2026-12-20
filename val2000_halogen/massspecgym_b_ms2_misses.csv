@@ -1,0 +1,67 @@
+identifier,B_prelmit_hit,added_loss_hits,extended_precursors_before_filter,extended_precursors_after_filter,C_ms2_hit,C_prelimit_hit,C_generated_target_before_filter,C_outcome
+MassSpecGymID0000176,False,1,16,16,False,False,False,"Added loss, target not generated"
+MassSpecGymID0014014,False,3,80,77,False,False,False,"Added loss, target not generated"
+MassSpecGymID0014360,True,3,1,1,False,True,False,"Added loss, target not generated"
+MassSpecGymID0019225,False,6,23,21,False,False,False,"Added loss, target not generated"
+MassSpecGymID0027684,False,7,46,39,False,False,False,"Added loss, target not generated"
+MassSpecGymID0027708,False,1,1,1,False,False,False,"Added loss, target not generated"
+MassSpecGymID0027709,False,4,67,58,False,False,False,"Added loss, target not generated"
+MassSpecGymID0027778,False,26,192,187,False,False,False,"Added loss, target not generated"
+MassSpecGymID0030419,False,3,3,3,False,False,False,"Added loss, target not generated"
+MassSpecGymID0032186,True,3,3,3,False,True,False,"Added loss, target not generated"
+MassSpecGymID0039259,False,4,10,8,False,False,False,"Added loss, target not generated"
+MassSpecGymID0040392,False,11,0,0,False,False,False,"Added loss, target not generated"
+MassSpecGymID0041614,False,2,1,1,False,False,False,"Added loss, target not generated"
+MassSpecGymID0041625,False,2,1,1,False,False,False,"Added loss, target not generated"
+MassSpecGymID0043722,False,1,2,2,False,False,False,"Added loss, target not generated"
+MassSpecGymID0046769,True,1,7,6,False,True,False,"Added loss, target not generated"
+MassSpecGymID0047508,False,4,0,0,False,False,False,"Added loss, target not generated"
+MassSpecGymID0047509,False,4,0,0,False,False,False,"Added loss, target not generated"
+MassSpecGymID0047785,False,10,23,20,False,False,False,"Added loss, target not generated"
+MassSpecGymID0047786,False,12,45,43,False,False,False,"Added loss, target not generated"
+MassSpecGymID0047788,False,17,61,58,False,False,False,"Added loss, target not generated"
+MassSpecGymID0047790,False,7,0,0,False,False,False,"Added loss, target not generated"
+MassSpecGymID0049905,False,4,12,10,False,False,False,"Added loss, target not generated"
+MassSpecGymID0051135,True,1,17,17,False,True,False,"Added loss, target not generated"
+MassSpecGymID0052143,True,4,0,0,False,True,False,"Added loss, target not generated"
+MassSpecGymID0060710,True,1,30,29,False,True,False,"Added loss, target not generated"
+MassSpecGymID0000453,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0000471,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0000535,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0000542,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0001622,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0001640,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0002099,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0002108,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006502,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006503,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006504,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006505,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006507,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006508,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006509,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006510,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006511,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006512,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006513,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006515,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006516,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006519,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006522,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006523,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006823,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006834,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0006835,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0014347,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0014379,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0027710,False,0,0,0,False,False,False,No loss added
+MassSpecGymID0027816,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0028560,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0028575,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0031965,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0041601,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0041612,False,0,0,0,False,False,False,No loss added
+MassSpecGymID0049164,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0051138,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0053436,True,0,0,0,False,True,False,No loss added
+MassSpecGymID0061336,True,0,0,0,False,True,False,No loss added
